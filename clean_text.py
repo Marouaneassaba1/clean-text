@@ -1,3 +1,17 @@
+"""clean_text - lightweight text cleaner for Arabic, French, English and Spanish.
+
+Usage:
+    from clean_text import clean_text
+
+    clean_text("كـــتاب أَهْلاً ١٢٣")        # "كتاب اهلا 123"
+    clean_text("Éléphant à l'école")        # "elephant a l'ecole"
+    clean_text("Éléphant", remove_accents=False)   # "éléphant"
+"""
+
+import re
+import unicodedata
+
+_all_ = ["clean_text", "strip_latin_accents"]
 # Arabic diacritics (tashkeel) and Quranic marks
 ARABIC_MARKS = re.compile(r"[\u0617-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]")
 
