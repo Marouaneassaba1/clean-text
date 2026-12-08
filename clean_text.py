@@ -12,6 +12,7 @@ import re
 import unicodedata
 
 _all_ = ["clean_text", "strip_latin_accents"]
+
 # Arabic diacritics (tashkeel) and Quranic marks
 ARABIC_MARKS = re.compile(r"[\u0617-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]")
 
